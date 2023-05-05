@@ -1,0 +1,5 @@
+1、下载node和安装  
+2、全局安装typeScript npm i -g typescript  
+3、使用tsc对ts文件进行编译  
+
+
